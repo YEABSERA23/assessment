@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nurse Assess</title>
+<meta name="description" content="Health assessment, physical examination, tests and nursing care plan for each patient.">
+<meta name="theme-color" content="#0b6b79">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nurse Assess">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-view="home">
+<!--APP-->
+<div id="app">
+  <div class="barwrap"><header id="bar"></header></div>
+  <nav class="subtabs" id="subtabs" hidden aria-label="Sections"></nav>
+  <main id="main"></main>
+  <nav class="bnav" id="bnav" hidden aria-label="Patient sections"></nav>
+  <button type="button" class="fab" id="fab" aria-label="Add a patient"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+  <div id="sheet" hidden></div>
+</div>
+<!--/APP-->
+<script src="js/data.js"></script>
+<script src="js/nanda.js"></script>
+<script src="js/care.js"></script>
+<script src="js/app.js"></script>
+<script>
+if("serviceWorker" in navigator && location.protocol.indexOf("http")===0){
+  window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});
+}
+</script>
+</body>
+</html>
